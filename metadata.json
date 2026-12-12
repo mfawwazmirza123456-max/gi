@@ -1,0 +1,6 @@
+{
+  "name": "Boogle It",
+  "description": "Search the web with Boogle's Answers, key points, favourites, search history, and offline downloadable PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

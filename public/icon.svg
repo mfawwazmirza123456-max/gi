@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" stroke="#E2E8F0" stroke-width="12" fill="#FFFFFF"/>
+  <!-- 4-color Boogle search ring -->
+  <path d="M236 106 A130 130 0 0 1 366 236" stroke="#DC2626" stroke-width="34" stroke-linecap="round"/>
+  <path d="M366 236 A130 130 0 0 1 236 366" stroke="#16A34A" stroke-width="34" stroke-linecap="round"/>
+  <path d="M236 366 A130 130 0 0 1 106 236" stroke="#EAB308" stroke-width="34" stroke-linecap="round"/>
+  <path d="M106 236 A130 130 0 0 1 236 106" stroke="#2563EB" stroke-width="34" stroke-linecap="round"/>
+  <!-- Magnifying handle -->
+  <line x1="334" y1="334" x2="414" y2="414" stroke="#2563EB" stroke-width="40" stroke-linecap="round"/>
+  <!-- Crisp B monogram -->
+  <path d="M196 176 H244 C268 176 284 190 284 210 C284 224 275 234 263 238 C278 242 288 254 288 270 C288 292 271 306 246 306 H196 V176 Z M224 202 V229 H242 C251 229 257 224 257 215.5 C257 207 251 202 242 202 H224 Z M224 252 V280 H244 C254 280 261 274.5 261 266 C261 257.5 254 252 244 252 H224 Z" fill="#0F172A"/>
+</svg>
